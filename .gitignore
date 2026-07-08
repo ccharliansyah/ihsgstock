@@ -1,0 +1,6 @@
+﻿Eksperimen_SML_Nama-siswa/
+Membangun_model/
+__pycache__/
+.ipynb_checkpoints/
+mlruns/
+*.pyc
